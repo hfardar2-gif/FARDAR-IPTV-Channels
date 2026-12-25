@@ -1,1 +1,12 @@
-﻿{"version":"1.0.0","playlists":[{"name":"All Channels","path":"playlists/all.m3u","count":0}]}
+{
+  "version": "1.1.0",
+  "catalog": "catalog.json",
+  "playlists": [
+    {
+      "name": "All Channels",
+      "path": "playlists/all.m3u",
+      "count": 2827
+    }
+  ],
+  "groups": 8
+}
