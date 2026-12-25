@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "version": "1.1.0-test",
+  "testOnly": true,
+  "groups": [
+    {
+      "id": "g:category-1",
+      "name": "شبکه‌های جم"
+    },
+    {
+      "id": "g:category-2",
+      "name": "شبکه‌های پرشیانا"
+    },
+    {
+      "id": "g:category-3",
+      "name": "شبکه‌های ایرانی"
+    },
+    {
+      "id": "g:category-4",
+      "name": "شبکه‌های خبری"
+    },
+    {
+      "id": "g:category-5",
+      "name": "شبکه‌های ورزشی"
+    },
+    {
+      "id": "g:category-6",
+      "name": "شبکه‌های موسیقی"
+    },
+    {
+      "id": "g:category-7",
+      "name": "شبکه‌های خارجی"
+    },
+    {
+      "id": "g:category-8",
+      "name": "شبکه‌های بدون پخش یا دارای مشکل"
+    }
+  ],
+  "channels": [
+    {
+      "key": "test:apple-hls",
+      "name": "HLS connectivity test (Apple example)",
+      "urls": [
+        "https://devstreaming-cdn.apple.com/videos/streaming/examples/img_bipbop_adv_example_ts/master.m3u8"
+      ],
+      "group": "g:category-7"
+    }
+  ],
+  "defaultFavorites": []
+}
